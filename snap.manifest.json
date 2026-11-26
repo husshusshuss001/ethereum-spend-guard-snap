@@ -1,9 +1,13 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "Shows your daily, weekly and monthly spend limits inside the MetaMask confirmation, and warns when a transaction would pass one.",
   "proposedName": "Ethereum Spend Guard",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/husshusshuss001/ethereum-spend-guard-snap.git"
+  },
   "source": {
-    "shasum": "HyOoR/AH7TGDHnv3Ex1HluEWYvytieVX2n74CIn1aI0=",
+    "shasum": "IQZkkBHdOCJKJ5HrI1voeGrg2Nz/wkt7azEvJX4A2HY=",
     "location": {
       "npm": {
         "filePath": "dist/bundle.js",

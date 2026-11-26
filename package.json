@@ -1,6 +1,6 @@
 {
   "name": "ethereum-spend-guard-snap",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "Shows the user's daily, weekly and monthly spend limits inside MetaMask's transaction confirmation.",
   "type": "module",
   "scripts": {
@@ -31,10 +31,21 @@
   "files": [
     "dist/",
     "images/",
+    "src/",
+    "snap.config.ts",
+    "tsconfig.json",
     "snap.manifest.json"
   ],
   "publishConfig": {
     "access": "public",
     "registry": "https://registry.npmjs.org/"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/husshusshuss001/ethereum-spend-guard-snap.git"
+  },
+  "bugs": {
+    "url": "https://github.com/husshusshuss001/ethereum-spend-guard-snap/issues"
+  },
+  "homepage": "https://github.com/husshusshuss001/ethereum-spend-guard-snap#readme"
 }
