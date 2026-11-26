@@ -1,0 +1,29 @@
+{
+  "version": "0.1.0",
+  "description": "Shows your daily, weekly and monthly spend limits inside the MetaMask confirmation, and warns when a transaction would pass one.",
+  "proposedName": "Ethereum Spend Guard",
+  "source": {
+    "shasum": "HyOoR/AH7TGDHnv3Ex1HluEWYvytieVX2n74CIn1aI0=",
+    "location": {
+      "npm": {
+        "filePath": "dist/bundle.js",
+        "packageName": "ethereum-spend-guard-snap",
+        "registry": "https://registry.npmjs.org/",
+        "iconPath": "images/icon.svg"
+      }
+    }
+  },
+  "initialPermissions": {
+    "endowment:rpc": {
+      "dapps": true,
+      "snaps": false
+    },
+    "endowment:transaction-insight": {
+      "allowTransactionOrigin": true
+    },
+    "snap_manageState": {},
+    "snap_dialog": {}
+  },
+  "platformVersion": "12.1.0",
+  "manifestVersion": "0.1"
+}

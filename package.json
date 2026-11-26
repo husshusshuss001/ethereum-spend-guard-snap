@@ -1,0 +1,40 @@
+{
+  "name": "ethereum-spend-guard-snap",
+  "version": "0.1.0",
+  "description": "Shows the user's daily, weekly and monthly spend limits inside MetaMask's transaction confirmation.",
+  "type": "module",
+  "scripts": {
+    "setup": "allow-scripts",
+    "build": "mm-snap build",
+    "serve": "mm-snap serve",
+    "start": "mm-snap watch",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@metamask/snaps-sdk": "12.1.0",
+    "@noble/curves": "^1.9.7",
+    "@noble/hashes": "^1.8.0"
+  },
+  "devDependencies": {
+    "@lavamoat/allow-scripts": "^5.1.1",
+    "@lavamoat/preinstall-always-fail": "^3.0.2",
+    "@metamask/snaps-cli": "^8.4.1",
+    "@types/bun": "latest",
+    "typescript": "^5.6.0"
+  },
+  "lavamoat": {
+    "allowScripts": {
+      "@lavamoat/preinstall-always-fail#3.0.2": false,
+      "@metamask/snaps-cli>@swc/core#1.11.31": false
+    }
+  },
+  "files": [
+    "dist/",
+    "images/",
+    "snap.manifest.json"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
